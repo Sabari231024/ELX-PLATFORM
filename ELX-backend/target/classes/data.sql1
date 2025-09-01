@@ -1,0 +1,11 @@
+INSERT INTO PRODUCT (AVAILABLE, BRAND, CATEGORY, DESC, NAME, PRICE, QUANTITY, REALEASDATE) VALUES
+(true, 'LG', 'home utilities', 'A double-door refrigerator with smart inverter compressor and energy efficiency.', 'LG Refrigerator 260L', 32000.00, 40, '2024-01-15'),
+(true, 'Samsung', 'home utilities', 'A fully automatic front-load washing machine with eco-bubble technology.', 'Samsung Washing Machine 7kg', 28000.00, 55, '2024-02-01'),
+(true, 'Philips', 'home utilities', 'High-efficiency air purifier with HEPA filter for clean indoor air.', 'Philips Air Purifier', 15000.00, 70, '2024-03-01'),
+(true, 'Whirlpool', 'home utilities', 'Convection microwave oven with multi-cooking modes and child lock safety.', 'Whirlpool Microwave Oven', 12000.00, 65, '2024-04-01'),
+(true, 'Prestige', 'home utilities', 'Portable induction cooktop with multiple power levels and safety features.', 'Prestige Induction Cooktop', 4500.00, 120, '2024-05-10'),
+(true, 'Dyson', 'home utilities', 'Cordless vacuum cleaner with powerful suction and intelligent cleaning modes.', 'Dyson Vacuum Cleaner V11', 48000.00, 25, '2024-06-20'),
+(true, 'Crompton', 'home utilities', 'High-speed ceiling fan with energy efficiency and stylish design.', 'Crompton Ceiling Fan', 2500.00, 200, '2024-07-05'),
+(true, 'Havells', 'home utilities', 'Storage water heater with adjustable thermostat and safety valve.', 'Havells Water Heater 25L', 8000.00, 85, '2024-08-12'),
+(true, 'Eureka Forbes', 'home utilities', 'RO + UV water purifier with mineral retention technology.', 'Eureka Forbes Water Purifier', 13500.00, 60, '2024-09-01'),
+(true, 'Panasonic', 'home utilities', '750W mixer grinder with stainless steel jars and safety lock system.', 'Panasonic Mixer Grinder', 6000.00, 95, '2024-10-10');
